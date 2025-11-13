@@ -1,0 +1,109 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.navbar{
+    display: grid;
+    grid-template-columns: 1fr auto;
+    background: white;
+}
+.navbar ul li a:hover{
+    background-color: rgba(255,255,255,0.08) ;
+    transform: translateY(-2px);
+}
+.navbar ul {
+    display: flex;
+    /* grid-template-columns: auto auto auto; */
+    gap: 50px;
+    list-style: none;
+}
+.navbar ul li a{
+    font-weight: 600px;
+    color: black;  
+    text-decoration: none;
+}
+/* end navbar */
+.hero{
+    background:center/cover url(../images/Hero.jpg) no-repeat;
+    height: 500px;
+    text-align: center;
+    padding: 10px;
+}
+.hero p{
+    color: white;
+}
+.hero button{
+    background: gold;
+    color: black;
+    border-radius: 16px;
+    margin-top: 10px;
+    padding: 10px 20px;
+    border: 1px gold solid;
+}
+.hero button:hover{
+    transform: translateY(-6px);
+
+}
+
+.artifacts{
+    padding: 2rem 0;
+}
+.artifacts h2{
+
+    text-align: center;
+     margin-top: 10px;
+}
+.artifacts main{
+    margin-top: 20px;
+    display: flex;
+     justify-content: space-between;
+}
+.artifacts div{
+    width: 190px;
+    text-align: center;
+    transition: 2s;
+}
+.artifacts div:hover{
+    transform: scale(1.2) ;
+    box-shadow: 3rem ; 
+}
+.artifacts b{
+    color: gray;
+}
+.gallery{
+    text-align: center;
+    padding: 2rem 0;
+}
+.gallery main{
+    margin-top: 10px;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 5px;
+}
+.gallery img{
+    border-radius: 10px;
+    transition: 0.5s;
+}
+.gallery img:hover{
+    transform: rotate(45deg);
+}
+.gallery h3{
+    border: 1px solid;
+    margin-top: 10px;
+    margin-left: 48%;
+    text-align: center;
+    width: 10rem;
+}
+footer{
+    margin-top: 20px;
+    text-align: center;
+    display: flex;
+    justify-content: space-between;
+    margin: 20px 0 0 0;
+    background-color: gray;
+    border-radius: 16px 16px 0 0;
+}
+footer i{
+    margin-right: 10px;
+}
